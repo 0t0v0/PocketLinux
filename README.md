@@ -56,7 +56,7 @@ PocketLinux/
 ### الطريقة 1: بدون Mac (عبر GitHub Actions)
 1. أنشئ مستودعاً جديداً على GitHub وارفع محتويات مجلد `PocketLinux`.
 2. توجّه إلى تبويب **Actions** وشغّل مسار **Build iOS App (.ipa)**.
-3. بعد انتهاء البناء على `macos-latest`، حمّل الملف المضغوط **`PocketLinux-iOS-IPA`** الذي يحتوي على `PocketLinux-unsigned.ipa`.
+3. بعد انتهاء البناء على `macos-26-intel`، حمّل الملف المضغوط **`PocketLinux-iOS-IPA`** الذي يحتوي على `PocketLinux-unsigned.ipa`.
 4. ثبّت ملف `.ipa` على الآيفون باستخدام أي أداة توقيع/تثبيت جانبي مثل **AltStore** أو **SideStore** أو **Sideloadly** (أو **TrollStore** للأجهزة المدعومة).
 
 ### الطريقة 2: باستخدام Mac وXcode
