@@ -1,0 +1,18 @@
+# Xcode generated files
+PocketLinux.xcodeproj/
+*.xcworkspace/
+build/
+DerivedData/
+*.ipa
+*.xcarchive
+
+# Temporary downloaded archives & test artifacts
+tinyemu.tar.gz
+tinyemu-2019-12-21/
+*.o
+*.d
+
+# macOS / editor
+.DS_Store
+*.swp
+*~
